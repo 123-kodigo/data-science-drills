@@ -6,7 +6,10 @@ Cada carpeta es un proyecto independiente con su propio notebook, dataset (o enl
 ## Índice de Proyectos
 
 
-1 | [Credit Risk Analysis](./Credit%20Risk) | Riesgo crediticio (impago de préstamos) | Limpieza de datos, imputación (regla de negocio y media), EDA univariado/bivariado y matriz de correlación | Python, Pandas, Seaborn | ✅ Completado |
+| # | Proyecto | Dominio / Problema | Enfoque Técnico | Herramientas | Estado |
+| :-: | :--- | :--- | :--- | :--- | :-: |
+| 01 | [Credit Risk Analysis](./Credit%20Risk) | Riesgo crediticio (impago de préstamos) | Limpieza de datos, imputación (regla de negocio y media), EDA univariado/bivariado y matriz de correlación | Python, Pandas, Seaborn | ✅ Completado |
+| 02 | *Próximamente* | — | — | — | 🚧 En progreso |
 
 
 Stack Tecnológico Utilizado
