@@ -216,3 +216,7 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+.env
+*.backup
+02-northwind-sql-python/data/northwind_backup
